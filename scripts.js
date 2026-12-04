@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
         img.src = 'media/obrero-vladi.jpg';
         img.alt = 'Mini Vladi obrero';
         img.onerror = () => {
-            img.src = 'media/cara-vladi.jpeg';
+            img.src = 'media/obrero-vladi.jpg';
         };
 
         builder.appendChild(img);
