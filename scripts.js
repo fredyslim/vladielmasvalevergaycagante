@@ -23,9 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const img = document.createElement('img');
-        img.src = 'media/obrero-vladi.png';
+        img.src = 'media/obrero-vladi.jpg';
         img.alt = 'Mini Vladi obrero';
-        // Respaldo por si aún no se guarda obrero-vladi.png
         img.onerror = () => {
             img.src = 'media/cara-vladi.jpeg';
         };
